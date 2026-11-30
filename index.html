@@ -1,0 +1,154 @@
+<!-- =========================================================
+     CHALLENGE 1: Document from Scratch
+     Valid HTML5 doctype, language, metadata, title, and body
+     ========================================================= -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Website | Module 02 Practical Assessment</title>
+  <meta name="description" content="Complete validated HTML document combining all challenges for the Module 02 Compulsory Practical Assessment.">
+</head>
+<body>
+  <header id="home">
+    <!-- Challenge 5 Repair: Fixed skipped <h3> to <h1> and closed unclosed <p> -->
+    <h1>My Website</h1>
+    <p>Welcome</p>
+
+    <!-- =========================================================
+         CHALLENGE 2: Semantic Navigation
+         Meaningful, working fragment links inside <nav> and <ul>
+         ========================================================= -->
+    <nav aria-label="Primary Navigation">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         CHALLENGE 3: Structure Content
+         Heading, paragraph, introduction, and unordered list
+         ========================================================= -->
+    <section id="about">
+      <h2>Frontend Development</h2>
+      <p>Frontend development involves building the part of an application users interact with.</p>
+      <p>Things frontend developers learn:</p>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+
+    <!-- =========================================================
+         CHALLENGE 5: Repaired Image & Section
+         Added meaningful alt text and dimensions to me.jpg
+         ========================================================= -->
+    <section id="projects">
+      <h2>Projects &amp; Profile</h2>
+      <img
+        src="me.jpg"
+        alt="Portrait of the website author"
+        width="300"
+        height="300"
+      >
+      <p>Explore my completed HTML Foundations projects, semantic layouts, and accessible web forms.</p>
+    </section>
+
+    <!-- =========================================================
+         CHALLENGE 4: Accessible Contact Form
+         Explicit labels, semantic fieldsets, native input types,
+         and Challenge 5 repaired native <button> (replacing <div>)
+         ========================================================= -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="/contact" method="post">
+        <fieldset>
+          <legend>Your Details</legend>
+
+          <p>
+            <label for="contact-name">Name (*):</label><br>
+            <input
+              type="text"
+              id="contact-name"
+              name="name"
+              required
+              minlength="2"
+              maxlength="80"
+              autocomplete="name"
+            >
+          </p>
+
+          <p>
+            <label for="contact-email">Email (*):</label><br>
+            <input
+              type="email"
+              id="contact-email"
+              name="email"
+              required
+              autocomplete="email"
+            >
+          </p>
+
+          <p>
+            <label for="contact-phone">Phone:</label><br>
+            <input
+              type="tel"
+              id="contact-phone"
+              name="phone"
+              autocomplete="tel"
+            >
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Your Message</legend>
+
+          <p>
+            <label for="contact-subject">Subject (*):</label><br>
+            <input
+              type="text"
+              id="contact-subject"
+              name="subject"
+              required
+              maxlength="100"
+            >
+          </p>
+
+          <p>
+            <label for="contact-message">Message (*):</label><br>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="5"
+              cols="40"
+              required
+              minlength="10"
+              maxlength="500"
+            ></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <!-- Challenge 5 Repair: Replaced <div onclick="submit()"> with a native submit button -->
+          <button type="submit">Send</button>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       CHALLENGE 6: Validation
+       Complete, semantic, W3C-valid HTML5 document
+       ========================================================= -->
+  <footer>
+    <p>&copy; 2026 My Website. All rights reserved.</p>
+  </footer>
+</body>
+</html>
